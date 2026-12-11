@@ -1,31 +1,32 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: ANON-AI-Labs-Inc
+repo: status
+
+secrets:
+  - STATUS_CHECK_TOKEN
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Web app
+    url: https://app.serus.ai
+    headers:
+      - "X-Serus-Status-Check: $STATUS_CHECK_TOKEN"
+  - name: API
+    url: https://api.serus.ai/health
+    headers:
+      - "X-Serus-Status-Check: $STATUS_CHECK_TOKEN"
+  - name: Website
+    url: https://www.serus.ai
+
+skipDeleteIssues: true
+skipTopicsUpdate: true
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.serus.ai
+  logoUrl: https://www.serus.ai/favicon.svg
+  name: Serus status
+  introTitle: "Serus status"
+  introMessage: "Live status of the Serus web app, API and website, checked every five minutes. Past incidents are listed below."
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+    - title: serus.ai
+      href: https://www.serus.ai
