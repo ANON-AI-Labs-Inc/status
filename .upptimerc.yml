@@ -18,7 +18,7 @@ sites:
     headers:
       - "X-Serus-Status-Check: $STATUS_CHECK_TOKEN"
   - name: Website
-    url: https://www.serus.ai
+    url: https://www.serus.ai/health.txt
 
 skipDeleteIssues: true
 skipTopicsUpdate: true
