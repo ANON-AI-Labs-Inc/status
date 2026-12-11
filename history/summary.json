@@ -4,19 +4,19 @@
     "url": "https://app.serus.ai",
     "icon": "https://icons.duckduckgo.com/ip3/app.serus.ai.ico",
     "slug": "web-app",
-    "status": "down",
-    "uptime": "32.85%",
-    "uptimeDay": "32.85%",
-    "uptimeWeek": "32.85%",
-    "uptimeMonth": "32.85%",
-    "uptimeYear": "32.85%",
-    "time": 1477,
-    "timeDay": 1477,
-    "timeWeek": 1477,
-    "timeMonth": 1477,
-    "timeYear": 1477,
+    "status": "up",
+    "uptime": "17.58%",
+    "uptimeDay": "17.58%",
+    "uptimeWeek": "17.58%",
+    "uptimeMonth": "17.58%",
+    "uptimeYear": "17.58%",
+    "time": 2194,
+    "timeDay": 2194,
+    "timeWeek": 2194,
+    "timeMonth": 2194,
+    "timeYear": 2194,
     "dailyMinutesDown": {
-      "2026-12-11": 0
+      "2026-12-11": 2
     }
   },
   {
@@ -24,19 +24,19 @@
     "url": "https://api.serus.ai/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.serus.ai.ico",
     "slug": "api",
-    "status": "down",
-    "uptime": "46.11%",
-    "uptimeDay": "46.11%",
-    "uptimeWeek": "46.11%",
-    "uptimeMonth": "46.11%",
-    "uptimeYear": "46.11%",
-    "time": 98,
-    "timeDay": 98,
-    "timeWeek": 98,
-    "timeMonth": 98,
-    "timeYear": 98,
+    "status": "up",
+    "uptime": "15.68%",
+    "uptimeDay": "15.68%",
+    "uptimeWeek": "15.68%",
+    "uptimeMonth": "15.68%",
+    "uptimeYear": "15.68%",
+    "time": 210,
+    "timeDay": 210,
+    "timeWeek": 210,
+    "timeMonth": 210,
+    "timeYear": 210,
     "dailyMinutesDown": {
-      "2026-12-11": 0
+      "2026-12-11": 1
     }
   },
   {
