@@ -6,11 +6,15 @@ secrets:
 
 sites:
   - name: Web app
-    url: https://app.serus.ai
+    url: https://app.serus.ai/health.json
     headers:
       - "X-Serus-Status-Check: $STATUS_CHECK_TOKEN"
   - name: API
     url: https://api.serus.ai/health
+    headers:
+      - "X-Serus-Status-Check: $STATUS_CHECK_TOKEN"
+  - name: Serus AI
+    url: https://agent.serus.ai/health
     headers:
       - "X-Serus-Status-Check: $STATUS_CHECK_TOKEN"
   - name: Website
@@ -24,7 +28,7 @@ status-website:
   logoUrl: https://www.serus.ai/favicon.svg
   name: Serus status
   introTitle: "Serus status"
-  introMessage: "Live status of the Serus web app, API and website, checked every five minutes. Past incidents are listed below."
+  introMessage: "Live status of the Serus web app, API, Serus AI and website, checked every five minutes. Past incidents are listed below."
   navbar:
     - title: Status
       href: /
