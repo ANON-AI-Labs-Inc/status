@@ -1,7 +1,7 @@
 name: Slack alerts
 on:
   workflow_run:
-    workflows: ["Uptime CI"]
+    workflows: ["Uptime CI", "Response Time CI"]
     types: [completed]
   schedule:
     - cron: "0 7 * * *"
