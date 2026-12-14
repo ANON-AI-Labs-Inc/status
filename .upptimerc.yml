@@ -23,14 +23,47 @@ sites:
 skipDeleteIssues: true
 skipTopicsUpdate: true
 
+graphBackgroundColor: "#e1d8fd"
+graphBorderColor: "#8b7bd2"
+
+# Upptime copies assets/ to the site root after export. Use absolute URLs so
+# Sapper doesn't generate a 404 directory at each asset path during its crawl.
 status-website:
   cname: status.serus.ai
-  logoUrl: https://www.serus.ai/favicon.svg
+  logoUrl: https://status.serus.ai/serus.svg
+  favicon: https://status.serus.ai/favicon-light.png
   name: Serus status
-  introTitle: "Serus status"
-  introMessage: "Live status of the Serus web app, API, Serus AI and website, checked every five minutes. Past incidents are listed below."
+  introTitle: System status
+  introMessage: We check each service every five minutes.
+  links:
+    - rel: stylesheet
+      href: https://status.serus.ai/status.css
+    - rel: icon
+      href: https://status.serus.ai/favicon-dark.png
+      media: "(prefers-color-scheme: dark)"
+    - rel: apple-touch-icon
+      href: https://status.serus.ai/apple-touch-icon.png
+  scripts:
+    - src: https://status.serus.ai/status.js
+      async: true
   navbar:
     - title: Status
       href: /
-    - title: serus.ai
-      href: https://www.serus.ai
+    - title: Open app
+      href: https://app.serus.ai
+
+i18n:
+  liveStatus: Services
+  overallUptime: Uptime $UPTIME
+  averageResponseTime: Avg. response $TIME ms
+  durationAll: All
+  activeIncidents: Active incidents
+  activeIncidentSummary: Opened $DATE
+  pastIncidents: Incident history
+  pastIncidentsResolved: Resolved in $MINUTES min
+  incidentReport: "View report #$NUMBER →"
+  scheduledMaintenance: Scheduled maintenance
+  pastScheduledMaintenance: Past maintenance
+  incidentBack: Back to status
+  incidentViewOnGitHub: View on GitHub
+  footer: "[serus.ai](https://www.serus.ai) · [Source code]($REPO) · Powered by [Upptime](https://upptime.js.org)"
