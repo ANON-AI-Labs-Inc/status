@@ -25,6 +25,12 @@ With [Upptime](https://upptime.js.org), you can get your own unlimited and free 
 
 [**Visit our status website →**](https://status.serus.ai)
 
+## Workflows
+
+The workflows in `.github/workflows` are edited by hand. Upptime's template update is turned off, so editing `.upptimerc.yml` no longer regenerates them; add a new site's secret to the `SECRETS_CONTEXT` lines yourself, and bump `upptime/uptime-monitor` by hand.
+
+Uptime CI posts to Slack when a service is down, then at most once an hour while it stays down, and once when it is back up. Daily stats posts each service's uptime and response time at 07:00 UTC. Both use the `SLACK_STATUS_WEBHOOK_URL` secret.
+
 ## 📄 License
 
 - Powered by: [Upptime](https://github.com/upptime/upptime)
